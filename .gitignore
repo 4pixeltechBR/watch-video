@@ -1,0 +1,12 @@
+# Saída de execução — gerada localmente a cada rodada, não deve ir pro repo
+video_workspace/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editores / sistema
+.DS_Store
+.vscode/

@@ -1,0 +1,6 @@
+# yt-dlp quebra com frequência quando sites mudam o player/API deles.
+# Se downloads pararem de funcionar do nada, tente primeiro: pip install -U yt-dlp
+yt-dlp>=2024.3.0
+opencv-python-headless>=4.8.0
+groq>=0.4.0
+imageio-ffmpeg>=0.4.9
